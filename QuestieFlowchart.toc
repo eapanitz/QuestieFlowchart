@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: |cffffd100Quest Flowchart|r (for Questie)
+## Notes: Visual branching quest chain flowcharts powered by QuestieDB, matching Questie's Journey UI.
+## Author: Fredo
+## Version: 1.1.0
+## X-Curse-Project-ID: 1834158
+## IconTexture: Interface\AddOns\QuestieFlowchart\icon.png
+## Category-enUS: Quests
+## Dependencies: Questie, QuestieDB
+## SavedVariables: QuestieFlowchartDB
+
+QuestieFlowchart.lua
